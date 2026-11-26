@@ -53,7 +53,7 @@
 }
 
 /* ==========================================
-   4. LISTVIEW ESTÉTICO Y SCROLLBAR
+   3. LISTVIEW AND SCROLLBAR
    ========================================== */
 .list-view {
     -fx-background-color: transparent;
@@ -64,9 +64,9 @@
 
 .list-view .list-cell {
     -fx-background-color: transparent;
-    -fx-text-fill: white; /* Letras blancas */
-    -fx-font-size: 18px;  /* Texto más grande */
-    -fx-font-family: "FontAwesomeSolid"; /* O la fuente que uses */
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-family: "FontAwesomeSolid";
     -fx-padding: 10px 5px;
     -fx-border-width: 0 0 1 0;
     -fx-border-color: rgba(255, 255, 255, 0.05); 
